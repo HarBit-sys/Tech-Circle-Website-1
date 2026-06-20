@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Circle — Where Learning Meets Execution</title>
+  <meta name="description" content="Tech Circle is a result-driven community for individuals serious about tech growth. Master DSA, explore AI/ML, build hackathon teams, and secure internships." />
+  <meta name="keywords" content="Tech Circle, tech community, DSA, AI, ML, hackathon, internship, coding, developers" />
+  <meta property="og:title" content="Tech Circle — Where Learning Meets Execution" />
+  <meta property="og:description" content="A result-driven community bridging the gap between learning and execution in tech." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <img src="/logo.png" alt="Tech Circle" class="logo-img" />
+        <span class="logo-text">Tech Circle</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#tracks" class="nav-link">Tracks</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+        <li><a href="#testimonials" class="nav-link">Stories</a></li>
+        <li><a href="#team" class="nav-link">Team</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+      <a href="https://chat.whatsapp.com/KWshcUmunZN3vh4OklKgv7" target="_blank" rel="noopener noreferrer" class="nav-cta">Join Us</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-overlay" id="mobileOverlay">
+    <ul class="mobile-nav-links">
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#tracks" class="mobile-link">Tracks</a></li>
+      <li><a href="#events" class="mobile-link">Events</a></li>
+      <li><a href="#testimonials" class="mobile-link">Stories</a></li>
+      <li><a href="#team" class="mobile-link">Team</a></li>
+      <li><a href="#faq" class="mobile-link">FAQ</a></li>
+      <li><a href="#join" class="mobile-link cta-mobile">Join the Community</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="hero">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Result-Driven Tech Community
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line reveal-up" style="--delay: 0.1s">TECH</span>
+        <span class="title-line gradient-text reveal-up" style="--delay: 0.2s">CIRCLE</span>
+      </h1>
+      <p class="hero-tagline reveal-up" style="--delay: 0.35s">Where Learning Meets Execution</p>
+      <p class="hero-description reveal-up" style="--delay: 0.45s">
+        We bridge the gap between learning and execution. A high-impact environment for developers 
+        to explore AI/ML, build winning hackathon teams, network with peers, and access career opportunities.
+      </p>
+      <div class="hero-buttons reveal-up" style="--delay: 0.55s">
+        <a href="https://chat.whatsapp.com/KWshcUmunZN3vh4OklKgv7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span>Join the Community</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="#events" class="btn btn-outline">
+          <span>Explore Events</span>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section class="about section-light" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <span class="section-tag reveal-up">WHO WE ARE</span>
+          <h2 class="section-title about-title reveal-up">
+            More than a Community —<br/>
+            <span class="gradient-text">A Launchpad</span> for Tech Careers
+          </h2>
+        </div>
+        <div class="about-right">
+          <p class="about-text reveal-up">
+            Founded in January 2026, Tech Circle is a result-driven community designed for individuals serious about tech growth. 
+            In just a few months, we've grown to <strong>1,600+ members</strong> — and we don't just share knowledge, <strong>we build careers together</strong>.
+          </p>
+          <p class="about-text reveal-up">
+            By focusing on active collaboration, we provide a high-impact environment where developers 
+            push boundaries, solve real problems, and grow together. From our very first hackathon to weekly workshops, 
+            every member is a contributor and every project is a stepping stone.
+          </p>
+          <div class="about-values reveal-up">
+            <div class="value-item">
+              <div class="value-icon">⚡</div>
+              <span>Execution First</span>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🤝</div>
+              <span>Collaboration</span>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🎯</div>
+              <span>Result Driven</span>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🚀</div>
+              <span>Career Growth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-bar reveal-up">
+        <div class="stat-item">
+          <span class="stat-number" data-target="1600">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Community Members</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="1500">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Event Registrations</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="1">0</span><span class="stat-suffix"></span>
+          <span class="stat-label">Flagship Hackathon</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-label-top">Est.</span>
+          <span class="stat-number-text">JAN 2026</span>
+          <span class="stat-label">Founded</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TRACKS ═══════════════════ -->
+  <section class="tracks section-dark" id="tracks">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">WHAT WE DO</span>
+        <h2 class="section-title reveal-up">Our <span class="gradient-text">Tracks</span></h2>
+        <p class="section-subtitle reveal-up">Focused tracks to accelerate your tech journey</p>
+      </div>
+      <div class="tracks-grid">
+        <!-- Track 1 -->
+        <div class="track-card reveal-up" style="--delay: 0.1s">
+          <div class="track-icon-wrap">
+            <span class="track-icon">🤖</span>
+          </div>
+          <h3 class="track-title">AI/ML Exploration</h3>
+          <p class="track-desc">
+            Hands-on projects, research paper discussions, model building workshops, 
+            and real-world AI applications to stay ahead of the curve.
+          </p>
+          <div class="track-tags">
+            <span class="track-tag">Deep Learning</span>
+            <span class="track-tag">NLP</span>
+            <span class="track-tag">Projects</span>
+          </div>
+        </div>
+        <!-- Track 3 -->
+        <div class="track-card reveal-up" style="--delay: 0.2s">
+          <div class="track-icon-wrap">
+            <span class="track-icon">🏆</span>
+          </div>
+          <h3 class="track-title">Hackathon Hub</h3>
+          <p class="track-desc">
+            Strategic team formation, mentor matching, ideation workshops, 
+            and proven winning strategies for national & international hackathons.
+          </p>
+          <div class="track-tags">
+            <span class="track-tag">Teams</span>
+            <span class="track-tag">Mentorship</span>
+            <span class="track-tag">Strategy</span>
+          </div>
+        </div>
+
+        <!-- Track 5 -->
+        <div class="track-card reveal-up" style="--delay: 0.3s">
+          <div class="track-icon-wrap">
+            <span class="track-icon">🌐</span>
+          </div>
+          <h3 class="track-title">Network Lounge</h3>
+          <p class="track-desc">
+            Connect with like-minded developers, founders, and industry professionals. 
+            Build meaningful relationships that open doors to collaborations and opportunities.
+          </p>
+          <div class="track-tags">
+            <span class="track-tag">Connections</span>
+            <span class="track-tag">Mentors</span>
+            <span class="track-tag">Peers</span>
+          </div>
+        </div>
+        <!-- Track 6 -->
+        <div class="track-card reveal-up" style="--delay: 0.4s">
+          <div class="track-icon-wrap">
+            <span class="track-icon">📢</span>
+          </div>
+          <h3 class="track-title">Internship Updates</h3>
+          <p class="track-desc">
+            Stay ahead with curated internship openings, off-campus drives, and hiring alerts 
+            from top companies delivered directly to the community.
+          </p>
+          <div class="track-tags">
+            <span class="track-tag">Hiring Alerts</span>
+            <span class="track-tag">Off-Campus</span>
+            <span class="track-tag">Opportunities</span>
+          </div>
+        </div>
+        <!-- Track 5 -->
+        <!-- Track 8 -->
+        <div class="track-card reveal-up" style="--delay: 0.5s">
+          <div class="track-icon-wrap">
+            <span class="track-icon">📜</span>
+          </div>
+          <h3 class="track-title">Free Certifications</h3>
+          <p class="track-desc">
+            Access curated free certification courses from Google, AWS, Microsoft, and more. 
+            Build a portfolio of industry-recognized credentials at zero cost.
+          </p>
+          <div class="track-tags">
+            <span class="track-tag">Google</span>
+            <span class="track-tag">AWS</span>
+            <span class="track-tag">Microsoft</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EVENTS ═══════════════════ -->
+  <section class="events section-light" id="events">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">STAY UPDATED</span>
+        <h2 class="section-title reveal-up">Upcoming <span class="gradient-text">Events</span></h2>
+        <p class="section-subtitle reveal-up">Don't miss out on what's happening next</p>
+      </div>
+
+      <!-- ── Featured Event: Tech Eximius 2026 ── -->
+      <div class="featured-event reveal-up">
+        <div class="featured-event-badge">
+          <span class="live-dot"></span>
+          REGISTRATIONS LIVE
+        </div>
+        <div class="featured-event-grid">
+          <div class="featured-event-info">
+            <div class="featured-event-type">Online Hackathon</div>
+            <h3 class="featured-event-title">
+              TECH <span class="gradient-text">EXIMIUS</span> 2026
+            </h3>
+            <p class="featured-event-tagline">Build. Collaborate. Create Impact.</p>
+            <p class="featured-event-desc">
+              Tech Circle proudly presents Tech Eximius 2026 — an online hackathon bringing together 
+              innovators, developers, designers, and problem solvers from across different colleges and communities.
+            </p>
+
+            <div class="featured-event-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon">✨</span>
+                <span>Build innovative solutions</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">🤝</span>
+                <span>Collaborate with amazing minds</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">🏆</span>
+                <span>Present to experienced judges</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">📜</span>
+                <span>Earn certificates</span>
+              </div>
+            </div>
+
+            <div class="featured-event-meta-row">
+              <div class="featured-meta-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                Team: 2–5 Members
+              </div>
+              <div class="featured-meta-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                Mode: Online
+              </div>
+            </div>
+
+            <div class="featured-event-buttons">
+              <a href="https://unstop.com/o/oQ6CASM?lb=use3IjG8&utm_medium=Share&utm_source=techcir72959&utm_campaign=Online_coding_challenge" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="register-btn">
+                <span>Register Now</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://chat.whatsapp.com/B9uGBAgFJGE8lx49QZ2uGN" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-whatsapp" id="whatsapp-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                <span>Join WhatsApp Group</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="featured-event-sidebar">
+            <div class="domains-card">
+              <h4 class="domains-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                Domains
+              </h4>
+              <div class="domains-grid">
+                <span class="domain-chip">🤖 AI / ML</span>
+                <span class="domain-chip">🏥 Healthcare</span>
+                <span class="domain-chip">💰 FinTech</span>
+                <span class="domain-chip">🌱 Sustainability</span>
+                <span class="domain-chip">🛡️ Women Safety</span>
+                <span class="domain-chip">⛓️ Blockchain & Web3</span>
+                <span class="domain-chip">📡 IoT & Smart Systems</span>
+                <span class="domain-chip">💡 Open Innovation</span>
+              </div>
+            </div>
+
+            <div class="event-contact-card">
+              <h4 class="domains-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Queries & Support
+              </h4>
+              <div class="event-contact-items">
+                <a href="tel:+919205969968" class="event-contact-link">Bhavika — +91 9205969968</a>
+                <a href="tel:+916395468506" class="event-contact-link">Noman — +91 6395468506</a>
+                <a href="mailto:techcircle2026@gmail.com" class="event-contact-link">techcircle2026@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+  <section class="testimonials section-dark" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">COMMUNITY VOICES</span>
+        <h2 class="section-title reveal-up">What Members <span class="gradient-text">Say</span></h2>
+        <p class="section-subtitle reveal-up">Real stories from real people in our community</p>
+      </div>
+      <div class="testimonial-featured reveal-up">
+        <div class="testimonial-card testimonial-single">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            Being part of Tech Circle helped me grow beyond academics and build real-world skills. 
+            Through projects, hackathons, collaboration, and continuous learning, I gained hands-on 
+            experience in data analytics, problem-solving, and teamwork. The community pushed me to 
+            explore new opportunities and turn ideas into action. Excited to keep learning and contributing!
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">HS</div>
+            <div class="author-info">
+              <span class="author-name">Harshit Saxena</span>
+              <span class="author-role">Data Analytics Enthusiast | Tech Explorer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TEAM ═══════════════════ -->
+  <section class="team section-light" id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">THE VISIONARIES</span>
+        <h2 class="section-title reveal-up">Founding <span class="gradient-text">Team</span></h2>
+        <p class="section-subtitle reveal-up">The passionate leaders who brought Tech Circle to life</p>
+      </div>
+      <div class="team-grid team-grid-founders">
+        <!-- Noman Khan — Founder -->
+        <div class="team-card reveal-up" style="--delay: 0.1s">
+          <div class="team-avatar">
+            <div class="avatar-placeholder">NK</div>
+          </div>
+          <h3 class="team-name">Noman Khan</h3>
+          <span class="team-role">Founder</span>
+          <p class="team-bio">Student at MJPRU College. Established Tech Circle with a vision of creating a dynamic platform where students can explore technology, develop practical skills, and collaborate on innovative ideas. Passionate about leadership and community building, he focuses on fostering an environment that encourages learning, creativity, and meaningful connections among aspiring developers, innovators, and technology enthusiasts.</p>
+          <div class="team-socials">
+            <a href="https://www.linkedin.com/in/noman-khan-5988ab33a" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="tel:+916395468506" class="social-link" aria-label="Phone">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+          </div>
+        </div>
+        <!-- Bhavika — Co-Founder -->
+        <div class="team-card reveal-up" style="--delay: 0.2s">
+          <div class="team-avatar">
+            <div class="avatar-placeholder">B</div>
+          </div>
+          <h3 class="team-name">Bhavika</h3>
+          <span class="team-role">Co-Founder</span>
+          <p class="team-bio">Student at IGDTUW College. With a strong passion for technology, innovation, and student empowerment, she plays a vital role in shaping the community's initiatives and outreach efforts. Committed to creating opportunities that enable students to learn, collaborate, and showcase their talents through events, workshops, and hackathons. Her vision is to bridge the gap between academic learning and practical application.</p>
+          <div class="team-socials">
+            <a href="https://www.linkedin.com/in/bhavika-188495281" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="tel:+919205969968" class="social-link" aria-label="Phone">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FAQ ═══════════════════ -->
+  <section class="faq section-dark" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">GOT QUESTIONS?</span>
+        <h2 class="section-title reveal-up">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        <p class="section-subtitle reveal-up">Everything you need to know about Tech Circle</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal-up">
+          <button class="faq-question" id="faq-btn-1">
+            <span>What is Tech Circle?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Tech Circle is a result-driven community designed for individuals serious about tech growth. We focus on active collaboration in DSA, AI/ML, hackathons, and career development — bridging the gap between learning and execution.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-question" id="faq-btn-2">
+            <span>How can I join Tech Circle?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>You can join Tech Circle through our WhatsApp community! Click the <a href="https://chat.whatsapp.com/KWshcUmunZN3vh4OklKgv7" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">Join Community</a> link or tap the "Join Tech Circle Now" button on this page to get started immediately.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-question" id="faq-btn-3">
+            <span>Is Tech Circle free to join?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! Tech Circle is completely free to join. We believe in making quality tech education and community support accessible to everyone. All our tracks, events, and resources are available at no cost.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-question" id="faq-btn-4">
+            <span>What commitment is expected from members?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>We expect active participation. This means attending events, contributing to discussions, working on projects, and helping fellow members. We're a community of doers — participation is what makes Tech Circle powerful.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-question" id="faq-btn-5">
+            <span>Do I need prior experience to join?</span>
+            <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>No prior experience is required! We welcome developers at all levels — from beginners to advanced. Each track has content suited for different experience levels, and our community is always ready to help you get started.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ JOIN CTA ═══════════════════ -->
+  <section class="join-cta" id="join">
+    <div class="container">
+      <div class="join-content">
+        <h2 class="join-title reveal-up">Ready to <span class="gradient-text">Level Up</span>?</h2>
+        <p class="join-text reveal-up">
+          Join 1,600+ developers who are building their tech careers together. 
+          Stop learning alone — start executing with a community that has your back.
+        </p>
+        <a href="https://chat.whatsapp.com/KWshcUmunZN3vh4OklKgv7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-whatsapp-cta reveal-up">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>Join Tech Circle on WhatsApp</span>
+        </a>
+        <div class="join-socials reveal-up">
+          <a href="#" class="join-social-link" aria-label="Discord">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg>
+          </a>
+          <a href="#" class="join-social-link" aria-label="LinkedIn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="join-social-link" aria-label="Instagram">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="join-social-link" aria-label="GitHub">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="#" class="join-social-link" aria-label="Twitter/X">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <img src="/logo.png" alt="Tech Circle" class="logo-img" />
+            <span class="logo-text">Tech Circle</span>
+          </a>
+          <p class="footer-tagline">Where Learning Meets Execution</p>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#tracks">Our Tracks</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#team">Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Community</h4>
+          <ul class="footer-links">
+            <li><a href="#">Discord</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="footer-links footer-contact">
+            <li>
+              <a href="tel:+919205969968">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Bhavika — +91 9205969968
+              </a>
+            </li>
+            <li>
+              <a href="tel:+916395468506">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Noman Khan — +91 6395468506
+              </a>
+            </li>
+            <li>
+              <a href="mailto:techcircle2026@gmail.com">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                techcircle2026@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Built with 💜 by Tech Circle &copy; 2026. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
